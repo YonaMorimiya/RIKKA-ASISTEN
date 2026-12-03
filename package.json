@@ -1,0 +1,23 @@
+{
+  "name": "rikka-bot",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp berbasis plugin (ESM) dengan Baileys",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.100",
+    "axios": "^1.7.0",
+    "baileys": "latest",
+    "chalk": "^5.3.0",
+    "cheerio": "^1.1.2",
+    "chokidar": "^3.6.0",
+    "pino": "^9.0.0",
+    "wa-sticker-formatter": "^4.4.4"
+  }
+}
