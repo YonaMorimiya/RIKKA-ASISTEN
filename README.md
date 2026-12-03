@@ -1,1 +1,0 @@
-# RIKKA-ASISTEN
